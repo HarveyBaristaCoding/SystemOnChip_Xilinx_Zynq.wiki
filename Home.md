@@ -5,7 +5,7 @@ Welcome to the SystemOnChip_Xilinx_Zynq wiki!
 使用的範例圖片 : 
 ![](https://i.imgur.com/FBgcQ1L.jpg)
 
-```python=
+```python
 # -*- coding: UTF-8 -*-
 import cv2
 import numpy as np
@@ -33,7 +33,7 @@ cv2.destroyAllWindows()
 ![](https://i.imgur.com/3qWJGOO.png)
 ![](https://i.imgur.com/4FyIEmc.png)
 ### Erosion、Dilation Example
-```python=
+```python
 # -*- coding: UTF-8 -*-
 import cv2
 import numpy as np
